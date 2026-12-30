@@ -1,0 +1,232 @@
+.stApp {
+    background-color: #F4F7F9 !important;
+    color: #1A202C !important;
+}
+.block-container {
+    padding-top: 3.2rem !important;
+    padding-bottom: 2.5rem;
+    max-width: 1180px;
+}
+
+/* Navbar */
+.nav-brand {
+    font-size: 20px;
+    font-weight: 800;
+    color: #063B2C;
+    padding-top: 6px;
+}
+.nav-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 4px;
+}
+.nav-search {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #F1F5F9;
+    color: #64748B;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+.nav-currency {
+    font-size: 12px;
+    color: #334155;
+    font-weight: 600;
+}
+.nav-profile {
+    width: 28px;
+    height: 28px;
+    background-color: #063B2C;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+/* Navbar Pills 1 Baris Rapi & Hitbox Penuh */
+div[data-testid="stPills"] {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+    overflow-x: auto !important;
+}
+div[data-testid="stPills"] button[kind="pills"] {
+    background-color: transparent !important;
+    color: #475569 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 6px 14px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    white-space: nowrap !important;
+}
+div[data-testid="stPills"] button[kind="pills"]:hover {
+    background-color: #E2E8F0 !important;
+    color: #063B2C !important;
+}
+div[data-testid="stPills"] button[kind="pillsActive"] {
+    background-color: #063B2C !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 6px 14px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+}
+
+/* Hero Title */
+.hero-title {
+    font-size: 40px;
+    font-weight: 800;
+    color: #063B2C;
+    line-height: 1.15;
+    margin-bottom: 10px;
+}
+.hero-subtitle {
+    font-size: 15px;
+    color: #64748B;
+    margin-bottom: 20px;
+    max-width: 650px;
+}
+
+/* Tombol Primary (Hijau Tua) */
+button[kind="primary"] {
+    background-color: #063B2C !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    min-height: 40px !important;
+}
+button[kind="primary"]:hover {
+    background-color: #042A1F !important;
+    color: #FFFFFF !important;
+}
+
+/* Tombol Secondary (Transparan/Putih Bersih) */
+button[kind="secondary"] {
+    background-color: #FFFFFF !important;
+    color: #334155 !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+    min-height: 40px !important;
+}
+button[kind="secondary"]:hover {
+    background-color: #F1F5F9 !important;
+    color: #063B2C !important;
+    border-color: #CBD5E1 !important;
+}
+
+/* Download Button */
+div.stDownloadButton > button {
+    background-color: #F8FAFC !important;
+    color: #0F172A !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    width: 100%;
+}
+div.stDownloadButton > button:hover {
+    background-color: #E2E8F0 !important;
+    color: #063B2C !important;
+}
+
+/* File Uploader Dropzone */
+[data-testid="stFileUploader"] section {
+    background-color: #FFFFFF !important;
+    border: 2px dashed #CBD5E1 !important;
+    border-radius: 16px !important;
+    padding: 28px 20px !important;
+}
+[data-testid="stFileUploader"] button {
+    background-color: #F1F5F9 !important;
+    color: #063B2C !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
+
+/* Box Putih & Halaman Detail */
+.white-box {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    margin-bottom: 20px;
+}
+.detail-label-top { font-size: 11px; font-weight: 700; color: #64748B; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 4px; }
+.detail-section-title { font-size: 20px; font-weight: 800; color: #063B2C; margin-bottom: 16px; }
+.highlight-item { background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.highlight-val { font-size: 16px; font-weight: 800; color: #063B2C; }
+.highlight-sub { font-size: 11px; color: #94A3B8; }
+.mini-stat-box { background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 12px; }
+.mini-stat-title { font-size: 10px; font-weight: 700; color: #64748B; text-transform: uppercase; }
+.mini-stat-val { font-size: 16px; font-weight: 800; color: #063B2C; margin: 4px 0; }
+.mini-stat-desc { font-size: 11px; color: #64748B; }
+.map-placeholder { background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%); border-radius: 12px; padding: 36px 20px; text-align: center; margin-bottom: 16px; border: 1px solid #CBD5E1; }
+.gmaps-btn { display: block; width: 100%; text-align: center; background-color: #063B2C; color: #FFFFFF !important; padding: 10px; border-radius: 8px; font-weight: 600; text-decoration: none; margin-top: 12px; }
+.gmaps-btn:hover { background-color: #042A1F; }
+.bar-bg { background-color: #E2E8F0; border-radius: 999px; height: 8px; width: 100%; margin: 6px 0 14px 0; overflow: hidden; }
+.bar-fill-dark { background-color: #063B2C; height: 100%; border-radius: 999px; }
+.bar-fill-teal { background-color: #0F766E; height: 100%; border-radius: 999px; }
+.bar-fill-gray { background-color: #64748B; height: 100%; border-radius: 999px; }
+
+/* Card Destinasi */
+.dest-card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    margin-bottom: 10px;
+    min-height: 215px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.badge-kat { padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #FFFFFF; }
+.kat-budaya { background-color: #064E3B; }
+.kat-bahari { background-color: #045D56; }
+.kat-cagar { background-color: #0F766E; }
+.kat-taman { background-color: #854D0E; }
+.badge-rating { background-color: #EFF6FF; color: #1E293B; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+.card-title { font-size: 20px; font-weight: 800; color: #0F172A; margin-bottom: 8px; }
+.card-meta { display: flex; gap: 10px; align-items: center; font-size: 12px; margin-bottom: 12px; }
+.meta-lokasi { color: #0F766E; font-weight: 600; }
+.meta-harga { background-color: #F1F5F9; color: #334155; padding: 2px 8px; border-radius: 6px; font-weight: 600; }
+.card-desc { font-size: 13px; color: #64748B; line-height: 1.5; }
+
+/* Schema Card (Unggah CSV) */
+.schema-card {
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+}
+.schema-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.schema-name { font-size: 13px; font-weight: 700; color: #0F172A; font-family: monospace; }
+.schema-type { background-color: #E0F2FE; color: #0369A1; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 6px; }
+.schema-ok { font-size: 11px; font-weight: 600; color: #0F766E; }
+.schema-err { font-size: 11px; font-weight: 600; color: #DC2626; }
+
+/* Tabel Pratinjau HTML Custom */
+.preview-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.preview-table th { text-align: left; padding: 10px 12px; background-color: #EFF6FF; color: #1E293B; font-weight: 700; border-bottom: 1px solid #E2E8F0; }
+.preview-table td { padding: 12px; border-bottom: 1px solid #F1F5F9; color: #334155; vertical-align: middle; }
+.cat-pill { display: inline-block; padding: 3px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; background-color: #E6F4EA; color: #063B2C; }
+.demo-bar-wrap { display: flex; align-items: center; gap: 6px; }
+.demo-bar { display: flex; height: 7px; width: 75px; border-radius: 99px; overflow: hidden; background-color: #E2E8F0; }
+
+/* Footer */
+.footer { display: flex; justify-content: space-between; align-items: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #E2E8F0; font-size: 13px; color: #64748B; }
